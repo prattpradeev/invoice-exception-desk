@@ -1,0 +1,15 @@
+{
+  "case_id": "UC1-T03",
+  "decision": "hold",
+  "reason_code": [
+    "MISSING_GRN"
+  ],
+  "amount": {
+    "value": 354928.66,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PO-7058"
+  ],
+  "needs_human": true
+}
